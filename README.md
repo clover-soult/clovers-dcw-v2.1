@@ -1,15 +1,7 @@
-Clover's Difficulty Chart is a difficulty-based spinning wheel game where every spin has a chance of landing on increasingly rare difficulties.
+Clover's Difficulty Chart is a rarity-based difficulty chart wheel featuring 6 charts and 38 difficulties. Each difficulty has its own color, rarity, and description, with the later charts introducing increasingly unusual and extreme results.
 
-The game features 6 charts, each containing a collection of difficulties with different rarity levels. The goal is to spin the wheel and see how rare a difficulty you can obtain. As you progress through the charts, the odds become increasingly extreme.
+Choose a chart version to determine how many difficulties are included, then spin the wheel to receive a random result. You can play in normal mode, where the wheel spins and physically lands on a difficulty, or fast-paced mode, where multiple results appear as cards at once. Rare results are highlighted with notifications.
 
-The game contains six progressively harder charts, each with its own difficulties, colors, and rarity values. The first chart contains the starting difficulties, while later charts introduce increasingly uncommon and extreme outcomes.
+The game also includes a rarity points leaderboard. Normal spins award RP based on how rare the result is, and scores are saved in your browser. Fast-paced rolls do not award RP.
 
-To play, select one of the six charts using the version buttons and press the SPIN button. Wait for the wheel to stop and check which difficulty you obtained. You can also drag or flick the wheel to spin it manually.
-
-Every difficulty has a probability of being obtained. For example, 1 in 2 means a 50% chance, 1 in 100 means a 1% chance, and 1 in 1,000,000 means a 0.0001% chance. The higher the denominator, the rarer the difficulty.
-
-The game includes six selectable difficulty charts, a weighted random spinning system, unique colors and gradients, animated wheel rotation, manual dragging and flicking, rarity indicators, a difficulty index, result descriptions, and special visual effects for certain difficulties.
-
-The objective is to obtain the rarest difficulties across all six charts. The further you progress, the more extreme the probabilities become.
-
-Good luck. You'll probably need it.
+Beating the game is extraordinarily difficult. The first charts are relatively accessible, but the odds become drastically smaller as you progress. The final difficulty of Chart 6, Absolutism, has a listed rarity of 1 in 64 quintillion. Reaching it through random rolls would require an absurd amount of luck. Even getting close to the fourth chart is an exceptional and insane result
